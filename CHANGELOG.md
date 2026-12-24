@@ -1,0 +1,139 @@
+# 📜 Changelog
+
+Alles, was in Dash Client neu ist. Das Neueste steht oben.
+
+## ⚡ `0.15.0` Dash hält sich selbst aktuell
+
+*24. Dezember 2026*
+
+- Dash bleibt jetzt von selbst aktuell: Gibt es eine neue Version, lädt und installiert er sie allein
+- Im neuen Bereich Community findest du tausende fertige Profile und übernimmst sie mit einem Klick
+- Strg + K durchsucht Profile, Server, Seiten und Mods auf einmal
+- Im Spiel wechselst du zwischen deinen Minecraft-Konten, ohne es zu schließen
+- Der Pinsel im Multiplayer-Menü ändert den Hintergrund
+
+## `0.14.0` Mod Menu und neues Dash Plus
+
+*24. Dezember 2026*
+
+- Das neue Mod Menu zeigt alle deine Mods mit Bild und öffnet ihre Einstellungen mit einem Klick
+- Dash Plus ist jetzt eine einzige Seite: Wähle bis zu drei Namenseffekte, schalte jedes Teil einzeln an und aus und speichere sechs eigene Looks
+- Das Lied über deinem Namen ist eine kleine Karte mit Album-Bild, der Blitz neben dem Namen ist kleiner
+- Neues Social Badge, Chat-Größe in Precise GUI, und das Sichtfeld geht in den Minecraft-Optionen bis 130
+
+## `0.13.1` Mods und Texture Packs hinzufügen geht wieder
+
+*24. Dezember 2026*
+
+- Mods, Texture Packs, Shader und Data Packs lassen sich wieder suchen und installieren
+- Du findest jetzt auch Texture Packs, die für andere Versionen gemacht sind
+- Der Texture Mixer zeigt, was jedes Pack wirklich ändert, auch wenn es nur das Item in der Hand oder seine Größe ist
+- Der Launcher braucht weniger Leistung und hat ein neues Symbol in der Taskleiste
+
+## `0.13.0` Das große Update: Dash Plus, Auto-Fixer und neue Mods
+
+*24. Dezember 2026*
+
+- Dash Plus ist komplett neu, mit Auren, einer Sprint-Spur und fertigen Looks
+- Der Auto-Fixer findet Mods, die dein Spiel stoppen, und hilft dir mit einem Klick
+- Neue Mods: Streamer Mode, Smart HUD, Heal Indicator, Jump Reset, Arrow Trail, Auto Highlight, Mouse Tracker und Uptime
+- Totem-Effekte sehen viel besser aus, Items sind richtig herum, und dein HUD behält im Inventar seine Größe
+
+## Ein komplett neuer Launcher
+
+*24. Dezember 2026*
+
+- Neue Startseite, neue Profile, Entdecken, Chat, Looks und Server, auf Deutsch und Englisch
+- Forge und NeoForge gehen jetzt, kaputte Dateien lassen sich reparieren, und du kannst eigene Mod-Dateien hinzufügen
+
+## `0.9.0` Musik, ein Textur-Mischer und viele Effekte
+
+*24. Dezember 2026*
+
+- Der Musik-Player zeigt das Album-Bild und nimmt seine Farbe an, in fünf Designs und im Pause-Menü, auf Wunsch mit Songtext
+- Misch deine Texturen Item für Item, mal dein eigenes Fadenkreuz und such dir Effekte für Kills, Totems und Mace-Treffer aus
+- Auch neu: Sound Editor, ein Taschenrechner im Inventar, dein Social-Name im Inventar und ein klarerer Invsee Counter
+
+## Ein ruhigerer Launcher
+
+*24. Dezember 2026*
+
+- Neue Server-Karten, größere Skins und Capes, 18 Farben und Schnee, der nicht stört
+
+## `0.8.2` Neunzehn neue Mods
+
+*23. Dezember 2026*
+
+- Fight Recap zeigt nach jedem Kampf eine kleine Karte
+- Shield Status färbt kaputte Schilde, mit Item Physics liegen Items flach, und Drop Protection rettet dein Schwert
+- Auch neu: Inventory HUD, Tab Editor, Hide Armor, Light Level, Borderless Fullscreen, Crystal Glow und mehr
+- Die neuesten Mods stehen immer ganz oben im Mod-Menü
+
+## Neue Startseite und echte Items
+
+*23. Dezember 2026*
+
+- Du siehst deine Konten, Freunde und Server direkt beim Öffnen
+- Profile zeigen jetzt echte Minecraft-Items
+
+## Entdecken, neue Logs und ein neuer Blitz
+
+*23. Dezember 2026*
+
+- Auf der neuen Seite „Entdecken“ findest du Modpacks, Mods, Texturen und Shader
+- Die Logs haben ein eigenes Fenster und du kannst mehrere Skins auf einmal hinzufügen
+
+## Der neue Launcher
+
+*23. Dezember 2026*
+
+- Neue Startseite, neue Anmeldung, 12 Farben und Klick-Geräusche
+- Nach dem Schließen bleibt Dash neben der Uhr
+
+## Icon-Editor
+
+*23. Dezember 2026*
+
+- Gib jedem Profil sein eigenes Icon: Hintergrund und Minecraft-Item aussuchen oder ein eigenes Bild nehmen
+- Rechtsklick auf ein Profil, dann „Icon ändern“
+
+## Der neue Blitz
+
+*23. Dezember 2026*
+
+- Dash hat einen neuen Blitz und eine neue Hauptfarbe
+- Eine andere gefällt dir besser? Einstellungen, Aussehen
+
+## Mod-Menü repariert
+
+*23. Dezember 2026*
+
+- Chat, Cosmetics und alles andere links lässt sich wieder anklicken
+
+## Neues Pause-Menü
+
+*23. Dezember 2026*
+
+- Drück Escape im Spiel und du siehst Server, Musik und FPS auf einen Blick
+- Screenshots erscheinen jetzt in der Ecke
+
+## Hotbar Armor
+
+*23. Dezember 2026*
+
+- Deine Rüstung neben der Hotbar, mit einem Ton, bevor sie kaputtgeht
+- Schalte es im Mod-Menü ein
+
+## `2d-items` 2D Items
+
+*23. Dezember 2026*
+
+- Items auf dem Boden sind flach und schauen immer zu dir
+- Leuchten und Lichtstrahlen kannst du an- und ausschalten
+
+## Dash Cape
+
+*23. Dezember 2026*
+
+- Verbinde Discord und du bekommst das schwarze Dash Cape kostenlos
+- Anlegen kannst du es unter Looks, Capes
