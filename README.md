@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="logo.png" width="220" alt="Dash Client Logo">
+<img src="logo.png" width="220" alt="Echo Client Logo">
 
-# ⚡ Dash Client Updates
+# 🔮 Echo Client Updates
 
-Dash Client hält sich selbst aktuell. Dafür ist diese Seite da.
+Echo Client hält sich selbst aktuell. Dafür ist diese Seite da. Früher hieß er Dash Client.
 
-[![Discord](https://img.shields.io/badge/Discord-Beitreten-ff930f?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0c0e)](https://discord.gg/JJBWGkqTuG)
+[![Discord](https://img.shields.io/badge/Discord-Beitreten-8b3df0?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0c0e)](https://discord.gg/JJBWGkqTuG)
 
 **Alles Weitere findest du auf unserem Discord:** [discord.gg/JJBWGkqTuG](https://discord.gg/JJBWGkqTuG)
 

@@ -1,8 +1,8 @@
 # 📜 Changelog
 
-Alles, was in Dash Client neu ist. Das Neueste steht oben.
+Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## ⚡ `0.17.2` Der Blitz auf noch mehr Servern
+## 🔮 `0.17.2` Der Blitz auf noch mehr Servern
 
 *24. Dezember 2026*
 
