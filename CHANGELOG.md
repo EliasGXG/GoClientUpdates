@@ -2,7 +2,17 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🔮 `0.17.2` Der Blitz auf noch mehr Servern
+## 🔮 `0.18.0` Dash Client heißt jetzt Echo Client
+
+*24. Dezember 2026*
+
+- Neuer Name, neuer Kristall und Lila als neue Farbe
+- Der Launcher ist neu gebaut: großer Start-Knopf, Neuigkeiten, Freunde und Partner-Server auf der Startseite, das Menü ist jetzt unten
+- Bei Cosmetics siehst du sofort, was du trägst
+- Im Spiel sind die Menüs ruhiger, mit kleinerem Logo und weniger Schnee
+- Alles, was du hattest, bleibt: Profile, Welten und Einstellungen
+
+## `0.17.2` Der Blitz auf noch mehr Servern
 
 *24. Dezember 2026*
 
