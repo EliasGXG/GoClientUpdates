@@ -2,7 +2,14 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.17.0` Neues Escape-Menü
+## ⚡ `0.17.1` Der Blitz auf öffentlichen Servern
+
+*24. Dezember 2026*
+
+- Viele große Server zeichnen eigene Namensschilder
+- Der Dash-Blitz ist jetzt auch dort zu sehen, so erkennst du, wer noch mit Dash spielt
+
+## `0.17.0` Neues Escape-Menü
 
 *24. Dezember 2026*
 
