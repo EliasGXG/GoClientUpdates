@@ -2,7 +2,16 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.16.1` Im Spiel ist alles wieder da
+## ⚡ `0.16.2` Der Blitz für alle
+
+*24. Dezember 2026*
+
+- Jeder, der mit Dash spielt, hat jetzt den Blitz neben dem Namen, über dem Kopf und in der Spielerliste
+- So siehst du sofort, wer auf deinem Server noch Dash benutzt
+- Erscheinst du offline, sieht niemand deinen Blitz
+- Außerdem sucht Dash gleich nach Updates, wenn du den Launcher wieder öffnest oder Minecraft schließt
+
+## `0.16.1` Im Spiel ist alles wieder da
 
 *24. Dezember 2026*
 
