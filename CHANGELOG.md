@@ -2,7 +2,15 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.16.2` Der Blitz für alle
+## ⚡ `0.17.0` Neues Escape-Menü
+
+*24. Dezember 2026*
+
+- Das Escape-Menü sieht jetzt aus wie der Startbildschirm von Dash: ruhig, in der Mitte und mit allem, was du brauchst
+- Klick oben links auf den Blitz, um ein anderes zu wählen: Dash Wide mit Musik, Dash Plus und FPS oder das normale Minecraft-Menü
+- Dash merkt sich deine Wahl
+
+## `0.16.2` Der Blitz für alle
 
 *24. Dezember 2026*
 
