@@ -2,7 +2,13 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.17.1` Der Blitz auf öffentlichen Servern
+## ⚡ `0.17.2` Der Blitz auf noch mehr Servern
+
+*24. Dezember 2026*
+
+- Den Dash-Blitz siehst du jetzt auch auf Namensschildern, die direkt am Spieler hängen, sogar wenn der Server dort einen Nickname zeigt
+
+## `0.17.1` Der Blitz auf öffentlichen Servern
 
 *24. Dezember 2026*
 
