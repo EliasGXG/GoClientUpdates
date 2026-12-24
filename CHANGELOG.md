@@ -2,7 +2,16 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.16.0` Freunde, Chat und Gruppen
+## ⚡ `0.16.1` Im Spiel ist alles wieder da
+
+*24. Dezember 2026*
+
+- In Version 0.16.0 fehlte Dash selbst, deshalb waren im Spiel das Menü, die Module und alles andere weg
+- Tut uns leid
+- Jetzt ist alles wieder da, auch deine Einstellungen
+- Ist das Spiel noch offen, schließ es und starte es neu
+
+## `0.16.0` Freunde, Chat und Gruppen
 
 *24. Dezember 2026*
 
