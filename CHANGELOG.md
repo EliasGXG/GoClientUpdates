@@ -2,7 +2,14 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.15.0` Dash hält sich selbst aktuell
+## ⚡ `0.15.1` Neuigkeiten auf der Startseite
+
+*24. Dezember 2026*
+
+- Die Startseite zeigt rechts, was neu in Dash ist
+- Nach jedem Update sagt dir Dash, dass es geklappt hat
+
+## `0.15.0` Dash hält sich selbst aktuell
 
 *24. Dezember 2026*
 
