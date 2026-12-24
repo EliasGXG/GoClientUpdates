@@ -2,7 +2,17 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## ⚡ `0.15.1` Neuigkeiten auf der Startseite
+## ⚡ `0.16.0` Freunde, Chat und Gruppen
+
+*24. Dezember 2026*
+
+- Füge Freunde über ihren Minecraft-Namen hinzu, sieh, wer online ist und auf welchem Server, und tritt mit einem Klick bei
+- Schreibt euch oder macht eine Gruppe auf
+- Alles geht auch im Spiel: Menü mit Rechts-Shift öffnen und auf Chat gehen
+- Hinweise oben rechts sagen dir, wenn ein Freund online kommt, einen Server betritt oder verlässt oder dir schreibt
+- Unter dem Dash-Logo steht jetzt, wie viele Leute Dash wirklich gerade offen haben
+
+## `0.15.1` Neuigkeiten auf der Startseite
 
 *24. Dezember 2026*
 
