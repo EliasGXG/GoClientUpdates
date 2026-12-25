@@ -2,7 +2,7 @@
 
 <img src="logo.png" width="220" alt="Echo Client Logo">
 
-# 🔮 Echo Client Updates
+# 🌙 Echo Client Updates
 
 Echo Client hält sich selbst aktuell. Dafür ist diese Seite da. Früher hieß er Dash Client.
 

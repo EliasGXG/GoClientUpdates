@@ -2,7 +2,18 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🔮 `0.18.0` Dash Client heißt jetzt Echo Client
+## 🌙 `0.20.0` Das große Echo-Update
+
+*25. Dezember 2026*
+
+- Neues Logo: der Echo-Mond, im Launcher, im Spiel und neben deinem Namen
+- Die Startseite hat fünf selbst gebaute Hintergründe, zuerst eine gemütliche Hütte
+- Neue schwarze Ladebildschirme von Echo Studios zeigen überall, wie weit es ist
+- Profile im Spiel öffnen sich mit einem Klick, du kannst deins veröffentlichen und die von anderen ansehen
+- Die Server-Seite ist jetzt für Partner da: Bewirb dich auf unserem Discord
+- Discord verbinden ist übersichtlicher
+
+## `0.18.0` Dash Client heißt jetzt Echo Client
 
 *24. Dezember 2026*
 
