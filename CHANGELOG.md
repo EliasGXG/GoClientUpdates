@@ -2,7 +2,17 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🌙 `0.21.0` Mach dein eigenes Texture Pack
+## 🌙 `0.22.0` Sieh, was deine Freunde tragen
+
+*25. Dezember 2026*
+
+- Echo-Spieler sehen jetzt mehr voneinander: Auren, Spuren, Namenseffekte, Capes und Emotes gibt es auch auf Servern mit eigenen Namensschildern, und Freunde sehen über deinem Namen, welches Lied du hörst (wenn du das bei Plus anmachst)
+- Neu im Chat: Unter Spieler steht jeder, der Echo Client gerade offen hat, mit seinem Profil
+- In den Einstellungen kannst du dich verstecken
+- Klick oben rechts auf dein Profil und stell dich auf Online, Abwesend, Nicht stören oder Offline
+- Nachrichten haben jetzt einen Ton, Module klicken leise beim An- und Ausschalten, und der Totem Counter zeigt verbrauchte Totems neben jedem Namen, auch neben deinem
+
+## `0.21.0` Mach dein eigenes Texture Pack
 
 *25. Dezember 2026*
 
