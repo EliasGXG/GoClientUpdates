@@ -1,8 +1,18 @@
 # 📜 Changelog
 
-Alles, was in Go Client neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client. Das Neueste steht oben.
+Alles, was in GoClient neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client. Das Neueste steht oben.
 
-## 💠 `0.22.0` Sieh, was deine Freunde tragen
+## 💠 `0.23.2` Echo Client heißt jetzt GoClient
+
+*25. Dezember 2026*
+
+- Neuer Name, neues Logo, neuer Look in Weiß, Blau und Schwarz: Deine Profile, Freunde und Einstellungen bleiben alle da
+- Neu ist der Glint Customizer: Gib Rüstung und Items eine eigene Glanzfarbe und stell ein, wie schnell und wohin sich der Glanz bewegt
+- Außerdem kannst du jetzt Profile, Modpacks und deine eigenen Texture Packs mit Freunden teilen, mit einem kurzen Code oder als Datei
+- Codes gelten 14 Tage, deine Welten, Wegpunkte und dein Konto sind nie dabei
+- Das Spiel braucht jetzt weniger Leistung für Schrift, Lichtstufen und die Lied-Karte, und Teilen und Updates sind sicherer geworden
+
+## `0.22.0` Sieh, was deine Freunde tragen
 
 *25. Dezember 2026*
 
