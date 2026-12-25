@@ -1,8 +1,22 @@
 # 📜 Changelog
 
-Alles, was in EchoClient neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client und 0.23 kurz GoClient. Das Neueste steht oben.
+Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
 
-## 💠 `0.25.0` Der neue EchoClient
+## 💠 `0.26.0` Dash Client ist zurück
+
+*25. Dezember 2026*
+
+- Wir heißen wieder Dash Client, und der originale Blitz ist wieder da: im Launcher, im Spiel und neben deinem Namen
+- Schwarz und Orange ist unser Look
+- Wählst du eine andere Farbe, zeigt sich der Blitz überall in dieser Farbe
+- Die wackelnden und brennenden Namen bei Dash Plus sind weg, ruhige Farben für den Namen bleiben
+- Auren und Spuren machen Pause und kommen schöner wieder
+- Deine Discord-Aktivität zeigt jetzt den Server, auf dem du spielst, mit seinem Bild
+- Zahlen-Adressen und private Server bleiben geheim, und du kannst es im Spiel in den Einstellungen ausschalten
+- Deine Profile, Welten, Freunde und Einstellungen bleiben alle da
+- Heißt dein Launcher noch EchoClient, wechselt er mit einem Klick
+
+## `0.25.0` Der neue EchoClient
 
 *25. Dezember 2026*
 
