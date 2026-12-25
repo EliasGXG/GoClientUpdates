@@ -2,7 +2,7 @@
 
 <img src="logo.png" width="180" alt="Go Client Logo">
 
-# 💿 Go Client Updates
+# 💠 Go Client Updates
 
 Go Client hält sich selbst aktuell. Dafür ist diese Seite da. Früher hieß er Echo Client und davor Dash Client.
 
