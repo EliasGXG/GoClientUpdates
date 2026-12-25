@@ -2,7 +2,23 @@
 
 Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
 
-## 💠 `0.26.0` Dash Client ist zurück
+## 💠 `0.27.0` Ein komplett neuer Launcher
+
+*25. Dezember 2026*
+
+- Der Launcher ist komplett neu, mit Pixelschrift, großen Bildern und allem auf einer Startseite
+- Jede Minecraft-Version hat ihr eigenes offizielles Bild
+- Auf der Startseite siehst du, was du zuletzt gespielt hast, und die zwei neuesten Versionen
+- Freunde und Chat öffnen sich als Leiste an der Seite, und den Chat kannst du in ein eigenes Fenster holen
+- Das Startmenü im Spiel ist größer, klarer und wächst mit deinem Fenster mit
+
+**🐛 Behoben**
+
+- Der Blitz neben deinem Namen und in der Spielerliste ist auch auf Servern mit eigener Spielerliste da
+- Du siehst Kosmetik und Emotes von anderen Dash-Client-Spielern wieder
+- Der Blitz neben Namen ist kleiner und sitzt näher am Namen
+
+## `0.26.0` Dash Client ist zurück
 
 *25. Dezember 2026*
 
