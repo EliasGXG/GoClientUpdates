@@ -2,7 +2,17 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🌙 `0.20.1` Ruhigere Startseite und Reparaturen
+## 🌙 `0.20.2` Hit Visuals, Totem Tweaks und neues Escape-Menü
+
+*25. Dezember 2026*
+
+- Neue Module: Hit Visuals lässt jeden Treffer in deiner Farbe aufleuchten, Player Outline legt eine leuchtende Linie um Spieler, Totem Counter zeigt, wie viele Totems noch da sind, und Totem Tweaks macht Totems kleiner und färbt ihre Partikel um
+- Crystal Glow hat einen hellen Kern, weiches Licht und neue Muster
+- Das große Escape-Menü ist zurück, ein Knopf öffnet das von Minecraft
+- Echo Client ist überall lila, und der Launcher hat neue Hintergründe
+- Im Launcher folgt dein Skin der Maus wieder in jeder Haltung
+
+## `0.20.1` Ruhigere Startseite und Reparaturen
 
 *25. Dezember 2026*
 
