@@ -1,8 +1,8 @@
 # 📜 Changelog
 
-Alles, was in Moon Client neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client. Das Neueste steht oben.
+Alles, was in Go Client neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client. Das Neueste steht oben.
 
-## 🌙 `0.22.0` Sieh, was deine Freunde tragen
+## 💿 `0.22.0` Sieh, was deine Freunde tragen
 
 *25. Dezember 2026*
 
