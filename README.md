@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" width="220" alt="Echo Client Logo">
+<img src="logo.png" width="180" alt="Echo Client Logo">
 
 # 🌙 Echo Client Updates
 
