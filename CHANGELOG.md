@@ -2,7 +2,16 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🌙 `0.20.0` Das große Echo-Update
+## 🌙 `0.20.1` Ruhigere Startseite und Reparaturen
+
+*25. Dezember 2026*
+
+- Die Startseite ist aufgeräumter
+- Der Mond neben dem Namen und in der Spielerliste ist etwas kleiner
+- Das Symbol auf dem Desktop verschwindet nach einem Update nicht mehr
+- Die Online-Zahl zählt geschlossene Launcher nicht mehr mit
+
+## `0.20.0` Das große Echo-Update
 
 *25. Dezember 2026*
 
