@@ -1,8 +1,21 @@
 # 📜 Changelog
 
-Alles, was in GoClient neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client. Das Neueste steht oben.
+Alles, was in EchoClient neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client und 0.23 kurz GoClient. Das Neueste steht oben.
 
-## 💠 `0.23.2` Echo Client heißt jetzt GoClient
+## 💠 `0.24.0` EchoClient, in Weiß oder Schwarz
+
+*25. Dezember 2026*
+
+- Wir heißen wieder EchoClient
+- Das Logo und alles, was du hast, bleiben gleich
+- Der Launcher sieht jetzt ruhiger und aufgeräumter aus
+- Such dir Weiß oder Schwarz aus, oder eine Farbe: Die Menüs im Spiel und unser Logo nehmen dieselbe Farbe, und die Ladebildschirme passen dazu
+- Eine kurze Tour zeigt beim ersten Start den Launcher, und ab und zu bekommst du einen kleinen Tipp
+- Auf der Startseite stehen deine Figuren jetzt vor schrägen Karten, und dein eigenes Bild geht weiterhin
+- Zu Weihnachten schneit es ein bisschen, das kannst du in den Einstellungen ausschalten
+- Und Bits sind jetzt blau
+
+## `0.23.2` Echo Client heißt jetzt GoClient
 
 *25. Dezember 2026*
 
