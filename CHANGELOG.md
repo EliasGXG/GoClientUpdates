@@ -2,7 +2,15 @@
 
 Alles, was in EchoClient neu ist. Bis 0.17 hieß er Dash Client, bis 0.22 Echo Client und 0.23 kurz GoClient. Das Neueste steht oben.
 
-## 💠 `0.24.0` EchoClient, in Weiß oder Schwarz
+## 💠 `0.25.0` Der neue EchoClient
+
+*25. Dezember 2026*
+
+- Bist du schon länger dabei, wechselst du jetzt mit einem Klick zum neuen EchoClient
+- Der alte Launcher löscht sich von selbst, und deine Profile, Welten, Freunde und Einstellungen bleiben alle da
+- Die Datei zum Herunterladen holt jetzt immer gleich die neueste Version, egal wie alt die Datei ist
+
+## `0.24.0` EchoClient, in Weiß oder Schwarz
 
 *25. Dezember 2026*
 
