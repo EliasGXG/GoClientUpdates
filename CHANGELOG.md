@@ -2,7 +2,23 @@
 
 Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
 
-## 💠 `0.27.0` Ein komplett neuer Launcher
+## 💠 `0.28.0` Startseite und Log-Fenster verfeinert
+
+*25. Dezember 2026*
+
+- Die Startseite ist bis ins Detail verfeinert, mit besserem Licht auf dem Bild, schmalerem Spielen-Knopf und klarerer Freunde-Leiste
+- Das Log-Fenster ist neu
+- Du siehst alles, was gerade läuft, wie viel Arbeitsspeicher und Prozessor es braucht, und kannst das Log filtern, durchsuchen und teilen
+- Das Installier-Fenster ist wieder orange mit einem großen Knopf
+- Das Symbol in der Taskleiste ist schwarz mit kleinerem Blitz
+
+**🐛 Behoben**
+
+- Die Online-Zahl zählt nur noch Launcher, die wirklich offen sind
+- Der Launcher öffnet in der richtigen Größe und Form
+- Die Freunde-Leiste verdeckt die Knöpfe oben nicht mehr
+
+## `0.27.0` Ein komplett neuer Launcher
 
 *25. Dezember 2026*
 
