@@ -2,7 +2,17 @@
 
 Alles, was in Echo Client neu ist. Bis Version 0.17 hieß er Dash Client. Das Neueste steht oben.
 
-## 🌙 `0.20.2` Hit Visuals, Totem Tweaks und neues Escape-Menü
+## 🌙 `0.21.0` Mach dein eigenes Texture Pack
+
+*25. Dezember 2026*
+
+- Neu: der Texture Pack Creator
+- Such dir irgendein Item oder einen Block, male es Pixel für Pixel um und sieh sofort, wie es in deiner Hand aussieht
+- Gib deinem Pack einen Namen, drück auf Use in game, und schon spielst du damit
+- Du kannst es auch als .zip für deine Freunde speichern
+- Du findest ihn ganz oben bei den Modulen, neben dem Texture Mixer
+
+## `0.20.2` Hit Visuals, Totem Tweaks und neues Escape-Menü
 
 *25. Dezember 2026*
 
