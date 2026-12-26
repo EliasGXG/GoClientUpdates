@@ -8,9 +8,16 @@ Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
 - Auf dem Startbildschirm gibt es unten rechts eine kleine News-Karte: Jede Version bekommt ihr eigenes Bild, ein Klick zeigt alles Neue
 - Dahinter liegt unsere eigene Wüste im Abendlicht, gebaut aus Minecraft-Blöcken
+- Oben links wechselst du dein Konto
 
 **🐛 Behoben**
 
+- Der Launcher geht nicht mehr winzig in der Ecke auf
+- Das Fenster vom Launcher ist größer
+- Neues Right-Shift-Menü: Leiste oben, alle Module in drei Spalten und schönere Knöpfe
+- Das Dash-Logo steht auch im Chat neben den Namen und bleibt zusammen mit anderen Mods sichtbar
+- Mehr FPS mit wehenden Capes, vor allem wenn viele Spieler da sind
+- Kein Absturz mehr im Menü zusammen mit Wavey Capes und Ears
 - Das Multiplayer-Menü füllt das ganze Fenster und hat denselben Hintergrund wie der Startbildschirm
 - Neuer Ladebildschirm: DASH CLIENT in Pixeln auf Schwarz, mit ruhigem Balken und Prozent
 - Die Logs öffnen sich im Launcher statt in einem eigenen Fenster und zeigen daneben Arbeitsspeicher und Prozessor
