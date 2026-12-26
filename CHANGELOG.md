@@ -2,7 +2,26 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## 💠 `0.30.1` Ein neuer Startbildschirm
+## 💠 `0.30.2` Der Launcher im neuen Look
+
+*26. Dezember 2026*
+
+- Freunde und Chat sind jetzt eine Seite direkt im Launcher, links mit Freunden, Gruppen und Anfragen
+- Cosmetics beginnt mit deinem Look und allen Kategorien: Was du trägst, ist hell, der Rest bleibt dunkel
+- Das Geschenk oben rechts zeigt, was in jeder Version neu ist
+
+**🐛 Behoben**
+
+- Du siehst das Dash-Logo bei jedem, der mit Dash Client spielt, und die anderen sehen deins: auch nach einem Neustart vom Launcher, wenn du für Freunde unsichtbar bist, und auf Servern mit eigenen Spieler-Nummern
+- Emotes und Looks von anderen bleiben nicht mehr hängen und fehlen nicht mehr
+- Launcher und Setup springen nicht mehr als winziges Fenster in die Ecke, auch nicht nach einem Update
+- Versionen: große Karten mit dem Bild jeder Version, daneben deine Spielzeit und der Knopf zum Spielen
+- Die Einstellungen sind in Reiter sortiert und leichter zu lesen
+- Mods, Versionen und Cosmetics haben einen neuen Look mit großen Titeln
+- Das Konto-Menü im Launcher ist kleiner
+- Die Neuigkeiten-Karte auf dem Startbildschirm im Spiel ist weg
+
+## `0.30.1` Ein neuer Startbildschirm
 
 *26. Dezember 2026*
 
