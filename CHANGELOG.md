@@ -2,7 +2,22 @@
 
 Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## 💠 `0.30.2` Der Launcher im neuen Look
+## 💠 `0.31.0` Dein eigener Server
+
+*26. Dezember 2026*
+
+- Starte deinen eigenen Minecraft-Server auf deinem PC, direkt im Launcher: Paper mit Plugins, Fabric mit Mods oder normales Vanilla
+- Lade Freunde mit einem Klick ein
+- Sie kommen direkt drauf, und du musst nichts am Router ändern
+- Schau in die Konsole, gib Befehle ein und stell Spielmodus, Schwierigkeit und Speicher ein
+- Du findest es oben rechts beim Server-Knopf
+
+**🐛 Behoben**
+
+- Hit Visuals sind komplett neu: ein heller Blitz genau dort, wo du triffst, zwei dünne Wellen und kleine leuchtende Funken
+- Neuigkeiten sind jetzt bei der Glocke, zusammen mit Freundschaftsanfragen und Server-Einladungen
+
+## `0.30.2` Der Launcher im neuen Look
 
 *26. Dezember 2026*
 
