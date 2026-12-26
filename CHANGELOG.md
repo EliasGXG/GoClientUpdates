@@ -1,8 +1,24 @@
 # 📜 Changelog
 
-Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
+Alles, was in Dash Client neu ist. Das Neueste steht oben.
 
-## 💠 `0.30.0` Das neue Dash Client Setup
+## 💠 `0.30.1` Ein neuer Startbildschirm
+
+*26. Dezember 2026*
+
+- Auf dem Startbildschirm gibt es unten rechts eine kleine News-Karte: Jede Version bekommt ihr eigenes Bild, ein Klick zeigt alles Neue
+- Dahinter liegt unsere eigene Wüste im Abendlicht, gebaut aus Minecraft-Blöcken
+
+**🐛 Behoben**
+
+- Das Multiplayer-Menü füllt das ganze Fenster und hat denselben Hintergrund wie der Startbildschirm
+- Neuer Ladebildschirm: DASH CLIENT in Pixeln auf Schwarz, mit ruhigem Balken und Prozent
+- Die Logs öffnen sich im Launcher statt in einem eigenen Fenster und zeigen daneben Arbeitsspeicher und Prozessor
+- Oben im Launcher ist es aufgeräumter: nur noch, wie viele Spieler online sind
+- Die Version vom Launcher steht jetzt in den Einstellungen
+- Die zuletzt gespielte Version steht auf Home immer ganz vorn
+
+## `0.30.0` Das neue Dash Client Setup
 
 *26. Dezember 2026*
 
@@ -75,34 +91,29 @@ Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo
 - Du siehst Kosmetik und Emotes von anderen Dash-Client-Spielern wieder
 - Der Blitz neben Namen ist kleiner und sitzt näher am Namen
 
-## `0.26.0` Dash Client ist zurück
+## `0.26.0` Schwarz und Orange
 
 *25. Dezember 2026*
 
-- Wir heißen wieder Dash Client, und der originale Blitz ist wieder da: im Launcher, im Spiel und neben deinem Namen
+- Der Blitz leuchtet im Launcher, im Spiel und neben deinem Namen
 - Schwarz und Orange ist unser Look
 - Wählst du eine andere Farbe, zeigt sich der Blitz überall in dieser Farbe
 - Die wackelnden und brennenden Namen bei Dash Plus sind weg, ruhige Farben für den Namen bleiben
 - Auren und Spuren machen Pause und kommen schöner wieder
 - Deine Discord-Aktivität zeigt jetzt den Server, auf dem du spielst, mit seinem Bild
 - Zahlen-Adressen und private Server bleiben geheim, und du kannst es im Spiel in den Einstellungen ausschalten
-- Deine Profile, Welten, Freunde und Einstellungen bleiben alle da
-- Heißt dein Launcher noch EchoClient, wechselt er mit einem Klick
 
-## `0.25.0` Der neue EchoClient
+## `0.25.0` Immer die neueste Version
 
 *25. Dezember 2026*
 
-- Bist du schon länger dabei, wechselst du jetzt mit einem Klick zum neuen EchoClient
-- Der alte Launcher löscht sich von selbst, und deine Profile, Welten, Freunde und Einstellungen bleiben alle da
 - Die Datei zum Herunterladen holt jetzt immer gleich die neueste Version, egal wie alt die Datei ist
+- Deine Profile, Welten, Freunde und Einstellungen bleiben beim Update alle da
 
-## `0.24.0` EchoClient, in Weiß oder Schwarz
+## `0.24.0` Dash Client, in Weiß oder Schwarz
 
 *25. Dezember 2026*
 
-- Wir heißen wieder EchoClient
-- Das Logo und alles, was du hast, bleiben gleich
 - Der Launcher sieht jetzt ruhiger und aufgeräumter aus
 - Such dir Weiß oder Schwarz aus, oder eine Farbe: Die Menüs im Spiel und unser Logo nehmen dieselbe Farbe, und die Ladebildschirme passen dazu
 - Eine kurze Tour zeigt beim ersten Start den Launcher, und ab und zu bekommst du einen kleinen Tipp
@@ -110,11 +121,10 @@ Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo
 - Zu Weihnachten schneit es ein bisschen, das kannst du in den Einstellungen ausschalten
 - Und Bits sind jetzt blau
 
-## `0.23.2` Echo Client heißt jetzt GoClient
+## `0.23.2` Glint Customizer und Teilen
 
 *25. Dezember 2026*
 
-- Neuer Name, neues Logo, neuer Look in Weiß, Blau und Schwarz: Deine Profile, Freunde und Einstellungen bleiben alle da
 - Neu ist der Glint Customizer: Gib Rüstung und Items eine eigene Glanzfarbe und stell ein, wie schnell und wohin sich der Glanz bewegt
 - Außerdem kannst du jetzt Profile, Modpacks und deine eigenen Texture Packs mit Freunden teilen, mit einem kurzen Code oder als Datei
 - Codes gelten 14 Tage, deine Welten, Wegpunkte und dein Konto sind nie dabei
@@ -124,8 +134,8 @@ Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo
 
 *25. Dezember 2026*
 
-- Echo-Spieler sehen jetzt mehr voneinander: Auren, Spuren, Namenseffekte, Capes und Emotes gibt es auch auf Servern mit eigenen Namensschildern, und Freunde sehen über deinem Namen, welches Lied du hörst (wenn du das bei Plus anmachst)
-- Neu im Chat: Unter Spieler steht jeder, der Echo Client gerade offen hat, mit seinem Profil
+- Dash-Spieler sehen jetzt mehr voneinander: Auren, Spuren, Namenseffekte, Capes und Emotes gibt es auch auf Servern mit eigenen Namensschildern, und Freunde sehen über deinem Namen, welches Lied du hörst (wenn du das bei Plus anmachst)
+- Neu im Chat: Unter Spieler steht jeder, der Dash Client gerade offen hat, mit seinem Profil
 - In den Einstellungen kannst du dich verstecken
 - Klick oben rechts auf dein Profil und stell dich auf Online, Abwesend, Nicht stören oder Offline
 - Nachrichten haben jetzt einen Ton, Module klicken leise beim An- und Ausschalten, und der Totem Counter zeigt verbrauchte Totems neben jedem Namen, auch neben deinem
@@ -147,7 +157,7 @@ Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo
 - Neue Module: Hit Visuals lässt jeden Treffer in deiner Farbe aufleuchten, Player Outline legt eine leuchtende Linie um Spieler, Totem Counter zeigt, wie viele Totems noch da sind, und Totem Tweaks macht Totems kleiner und färbt ihre Partikel um
 - Crystal Glow hat einen hellen Kern, weiches Licht und neue Muster
 - Das große Escape-Menü ist zurück, ein Knopf öffnet das von Minecraft
-- Echo Client ist überall lila, und der Launcher hat neue Hintergründe
+- Der Launcher hat neue Hintergründe
 - Im Launcher folgt dein Skin der Maus wieder in jeder Haltung
 
 ## `0.20.1` Ruhigere Startseite und Reparaturen
@@ -155,26 +165,24 @@ Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo
 *25. Dezember 2026*
 
 - Die Startseite ist aufgeräumter
-- Der Mond neben dem Namen und in der Spielerliste ist etwas kleiner
+- Das Logo neben dem Namen und in der Spielerliste ist etwas kleiner
 - Das Symbol auf dem Desktop verschwindet nach einem Update nicht mehr
 - Die Online-Zahl zählt geschlossene Launcher nicht mehr mit
 
-## `0.20.0` Das große Echo-Update
+## `0.20.0` Das große Dash-Update
 
 *25. Dezember 2026*
 
-- Neues Logo: der Echo-Mond, im Launcher, im Spiel und neben deinem Namen
 - Die Startseite hat fünf selbst gebaute Hintergründe, zuerst eine gemütliche Hütte
-- Neue schwarze Ladebildschirme von Echo Studios zeigen überall, wie weit es ist
+- Neue schwarze Ladebildschirme zeigen überall, wie weit es ist
 - Profile im Spiel öffnen sich mit einem Klick, du kannst deins veröffentlichen und die von anderen ansehen
 - Die Server-Seite ist jetzt für Partner da: Bewirb dich auf unserem Discord
 - Discord verbinden ist übersichtlicher
 
-## `0.18.0` Dash Client heißt jetzt Echo Client
+## `0.18.0` Der Launcher ist neu gebaut
 
 *24. Dezember 2026*
 
-- Neuer Name, neuer Kristall und Lila als neue Farbe
 - Der Launcher ist neu gebaut: großer Start-Knopf, Neuigkeiten, Freunde und Partner-Server auf der Startseite, das Menü ist jetzt unten
 - Bei Cosmetics siehst du sofort, was du trägst
 - Im Spiel sind die Menüs ruhiger, mit kleinerem Logo und weniger Schnee
