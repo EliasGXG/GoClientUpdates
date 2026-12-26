@@ -2,7 +2,28 @@
 
 Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
 
-## 💠 `0.29.0` 46 neue Capes und ein eigenes Freunde-Fenster
+## 💠 `0.30.0` Das neue Dash Client Setup
+
+*26. Dezember 2026*
+
+- Dash Client hat ein eigenes Setup mit ein paar schnellen Schritten
+- Es installiert immer die neueste Version, du musst es also nur einmal herunterladen
+- Jeder Launcher fragt dich einmal nach dem neuen Setup, ein Klick reicht und alles, was du hast, bleibt
+- Der Launcher, das Setup und die Menüs im Spiel zeigen immer den Banner der neuesten Minecraft-Version
+- Auf dem Titelbild lebt er: Er bewegt sich mit der Maus, dazu gibt es Schnee, Funken oder Blätter, je nachdem was zum Update passt
+- Neues Modul Music Above Head: Eine kleine Karte zeigt, was du gerade hörst, und du siehst auch die Musik von allen anderen mit Dash Client
+
+**🐛 Behoben**
+
+- Der ganze Launcher hat jetzt runde Ecken, und das Tutorial ist aufgeräumter mit größerem Bild
+- Emotes von anderen sind immer zu sehen, auch wenn du selbst keine benutzt oder andere Mods den Spieler verändern
+- Der Extra-Text über dem Namen hat keinen Schalter mehr: Schreib etwas rein, und er ist da
+- Das Logo neben dem Namen bleibt auch mit anderen Mods sichtbar
+- Capes und Elytra gehen bei jedem Emote mit, beim Sitzen liegt das Cape auf dem Boden
+- Mit unseren Capes war die Elytra unsichtbar, jetzt hat sie Flügel im Muster von deinem Cape
+- Die Knöpfe zum Schließen sitzen im Tutorial an der richtigen Stelle
+
+## `0.29.0` 46 neue Capes und ein eigenes Freunde-Fenster
 
 *26. Dezember 2026*
 
