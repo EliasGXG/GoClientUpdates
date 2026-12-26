@@ -2,7 +2,27 @@
 
 Alles, was in Dash Client neu ist. Von 0.18 bis 0.25 hieß er zwischendurch Echo Client, Moon Client und GoClient. Das Neueste steht oben.
 
-## 💠 `0.28.0` Startseite und Log-Fenster verfeinert
+## 💠 `0.29.0` 46 neue Capes und ein eigenes Freunde-Fenster
+
+*26. Dezember 2026*
+
+- Unter Cosmetics warten 46 neue Capes, viele davon mit Animation, und jeder mit Dash Client sieht sie an dir
+- Freunde haben jetzt ein eigenes großes Fenster mit Einstellungen für deinen Status, deine Privatsphäre und Mitteilungen
+- Such dir ein Minecraft-Banner als Bild für dein Profil aus
+- Das Startbild liegt jetzt hinter jeder Seite
+- Beta-Tester können Dash Client direkt auf unserem Discord herunterladen
+
+**🐛 Behoben**
+
+- Player Outline ist komplett neu: ein feiner Strich mit sanftem Schein, genau um Spieler, Rüstung und Items
+- Der Launcher geht zu, wenn Minecraft startet, und kommt wieder, wenn du Minecraft schließt
+- Das Logo neben dem Namen, Cosmetics und deine Discord-Aktivität werden zuverlässiger angezeigt, auch auf Servern
+- Die Spielzeit oben verdeckt die Reiter nicht mehr
+- Das Discord-Cape sieht viel besser aus
+- Der Launcher öffnet etwas größer
+- Der Updater und unser Server sind noch sicherer
+
+## `0.28.0` Startseite und Log-Fenster verfeinert
 
 *25. Dezember 2026*
 
